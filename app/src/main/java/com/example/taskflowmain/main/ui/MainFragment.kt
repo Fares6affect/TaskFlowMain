@@ -6,9 +6,9 @@ import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import androidx.recyclerview.widget.LinearLayoutManager
+import com.example.taskflowmain.core.ui.CountriesAdapter
 import com.example.taskflowmain.databinding.FragmentMainBinding
 import com.example.taskflowmain.main.domain.Country
-import com.example.taskflowmain.main.ui.CountriesAdapter
 
 private const val ARG_PARAM1 = "param1"
 private const val ARG_PARAM2 = "param2"
@@ -42,9 +42,13 @@ class MainFragment : Fragment() {
             List(10) {
                 Country(
                     "main_image",
-                    "123"
+                    "123",
+                    "456",
+                    false
                 )
-            }
+            },
+            0,
+            {}
         )
 
         return binding.root

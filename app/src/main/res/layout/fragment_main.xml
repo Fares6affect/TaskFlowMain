@@ -120,7 +120,6 @@
         app:layout_constraintTop_toTopOf="@id/pop_nav"
         app:layout_constraintBottom_toBottomOf="@id/pop_nav"
         app:layout_constraintEnd_toEndOf="parent"
-        android:layout_marginEnd="20dp"
         android:backgroundTint="@android:color/transparent"
         app:icon="@drawable/ic_keyboard_arrow_right_24"
         app:iconGravity="textEnd"
